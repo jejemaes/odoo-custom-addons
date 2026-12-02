@@ -12,6 +12,7 @@ You can track your vendors, customers and other contacts.
 """,
     'depends': ['base', 'mail'],
     'data': [
+        'models/res_partner.xml',
         'views/res_partner_views.xml',
     ],
     'license': 'LGPL-3',

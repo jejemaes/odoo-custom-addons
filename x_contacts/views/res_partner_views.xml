@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
+    <record id="res_partner_view_form" model="ir.ui.view">
+        <field name="name">res.partner.form.x_contacts</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@name='partner_address_country']/.." position="after">
+                <field name="x_bank_account_number"/>
+            </xpath>
+        </field>
+    </record>
+
     <record id="action_contacts" model="ir.actions.act_window">
         <field name="name">Contacts</field>
         <field name="path">contacts</field>
